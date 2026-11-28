@@ -27,4 +27,4 @@ I'm **Martin**, a freelance developer from the Netherlands. I build Android apps
 
 [martnl.nl](https://www.martnl.nl) · [All projects](https://github.com/martnl5)
 
-<sub>Source code for this product is private. Happy to walk you through it on a call.</sub>
+<sub>Source code for this product is private. Happy to walk you through it in writing.</sub>
